@@ -2,12 +2,13 @@ name: Reminder
 
 on:
   schedule:
-    - cron: "30 16 * * *"   # Runs daily at 16:30 UTC (10:00 PM IST)
-  workflow_dispatch:        # Allows manual trigger from GitHub UI
+    - cron: "30 16 * * *"   # 10:00 PM IST
+  workflow_dispatch:
 
 jobs:
   reminder:
     runs-on: ubuntu-latest
+    environment: Discord_accountability_bot
 
     steps:
       - uses: actions/checkout@v3
