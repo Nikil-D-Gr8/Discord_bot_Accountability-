@@ -2,7 +2,8 @@ name: Midnight
 
 on:
   schedule:
-    - cron: "30 18 * * *"
+    - cron: "30 18 * * *"   # Runs daily at 18:30 UTC (12:00 AM IST)
+  workflow_dispatch:        # Allows manual trigger from GitHub UI
 
 jobs:
   midnight:
@@ -10,10 +11,13 @@ jobs:
 
     steps:
       - uses: actions/checkout@v3
+
       - uses: actions/setup-python@v4
         with:
           python-version: "3.11"
+
       - run: pip install -r requirements.txt
+
       - run: python bot.py
         env:
           BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
