@@ -102,7 +102,7 @@ async def reminder(channel):
     mentions = " ".join([f"<@{u['discord_id']}>" for u in users])
 
     await channel.send(
-        f"📚 Reminder!\n\nReport what DSA topics you studied today.\n\n{mentions}"
+        f"📚 Reminder!\n\nHi Chello!! Iniku ena padicha ?? .\n\n{mentions}"
     )
 
 
@@ -140,7 +140,7 @@ async def midnight(channel):
         )
     else:
         await channel.send(
-            f"🎉 Everyone reported yesterday!\n\n📊 Streaks:\n{streak_table}"
+            f"🎉 Everyone reported yesterday, super chello !\n\n📊 Streaks:\n{streak_table}"
         )
 
 
